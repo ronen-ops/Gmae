@@ -1,0 +1,6 @@
+{
+  "name": "Mafia's Shot",
+  "description": "Build your crew. Pull the heist. Survive the heat. A top-down 2D cooperative survival shooter with roguelite builds, weapon evolutions, heists, and online co-op.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
